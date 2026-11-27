@@ -1680,7 +1680,7 @@ function main(config) {
     'RULE-SET,private_ip,直连',
     ...functionalIpRules,
     `MATCH,${ruleOptionsEnable.极简国内外分流模式 ? '默认代理' : '漏网之鱼'}`,
-    'NETWORK,UDP,REJECT',
+    //'NETWORK,UDP,REJECT',
   ];
 
   newConfig['mixed-port'] = 7890;
