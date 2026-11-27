@@ -25,23 +25,23 @@ const ruleOptionsEnable = {
 
   // 以下为分流策略配置
   BT: true, // BT / DHT 下载流量（默认直连）
-  Google: true, // Google服务
+  Google: false, // Google服务
   AI: true, // 国外AI服务
   Telegram: true, // Telegram通讯软件
   Steam: true, // Steam游戏平台
   AdBlock: true, // 广告拦截
 
   // 以下为非分流策略配置
-  优先机场DNS: false, // 优先使用订阅原始 DNS 解析代理节点
+  优先机场DNS: true, // 优先使用订阅原始 DNS 解析代理节点
   极简国内外分流模式: false, // 是否启用极简国内外分流模式
   生成地区自动选择组: true, // 是否生成地区自动选择策略组
   隐藏地区手动选择组: false, // 是否隐藏地区手动选择策略组
-  生成高低倍率组: true, // 是否生成低倍率/高倍率策略组
-  生成家宽节点组: true, // 是否生成家宽（住宅/原生 IP）节点策略组
+  生成高低倍率组: false, // 是否生成低倍率/高倍率策略组
+  生成家宽节点组: false, // 是否生成家宽（住宅/原生 IP）节点策略组
   分流组添加所有节点: false, // 是否为分流策略组添加所有节点
   过滤低倍率节点: false, // 是否过滤低倍率节点
   过滤高倍率节点: false, // 是否过滤高倍率节点
-  过滤非地区节点: true, // 是否过滤非地区节点
+  过滤非地区节点: false, // 是否过滤非地区节点
   屏蔽代理QUIC流量: true, // 是否屏蔽非国内目标的 QUIC 流量
   代理IPV4优先: false, // 是否将订阅节点统一为 IPv4 优先（与“代理IPV6优先”同时开启时不生效）
   代理IPV6优先: false, // 是否将订阅节点统一为 IPv6 优先（与“代理IPV4优先”同时开启时不生效）
